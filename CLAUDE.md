@@ -36,7 +36,7 @@ Sem cookies, sem rastreadores, sem chamadas externas. O formulário não guarda 
 
 ## Pendências antes do lançamento
 
-1. Número do WhatsApp em `NUMERO` no fim do `index.html` (formato 55 + DDD + número).
+1. WhatsApp configurado em `NUMERO` no fim do `index.html`: 5531988961256, com o 9 na frente (informado como 8896-1256). Confirmar com um envio de teste.
 2. E-mail de contato: substituir `[contato@seudominio.com.br]` nas páginas legais e voltar a exibir no rodapé.
 3. Link do Instagram no rodapé (removido até existir o perfil).
 4. Plataforma de videochamada na política de privacidade ("[a definir]").
