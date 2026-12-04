@@ -18,7 +18,10 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 4. Diferencial: mais de 10 anos de cuidado na Enfermagem, apresentados como trajetória, nunca como experiência clínica em psicologia. Não citar empresas ou obras.
 5. Público: adolescentes (com o responsável legal), adultos e idosos. Sem atendimento a crianças.
 6. On-line para todo o Brasil e presencial em Ipatinga-MG.
-7. Fase 1: atendimentos à noite e aos sábados (o formulário só oferece esses períodos).
+7. Horário: segunda a sábado, em horário comercial; à noite conforme a agenda (decisão de 04/12/2026, substitui "só noite e sábado" da nota 02).
+8. Sessões de 30 ou 50 minutos.
+9. Contato: WhatsApp (31) 98896-1256 e kharenoliveirapsi@gmail.com.
+10. Preço não aparece no site (Código de Ética, art. 20, "d", e decisão da nota 02). Valores são informados no primeiro contato.
 
 ## Regras de texto
 
@@ -36,10 +39,9 @@ Sem cookies, sem rastreadores, sem chamadas externas. O formulário não guarda 
 
 ## Pendências antes do lançamento
 
-1. WhatsApp configurado em `NUMERO` no fim do `index.html`: 5531988961256, com o 9 na frente (informado como 8896-1256). Confirmar com um envio de teste.
-2. E-mail de contato: substituir `[contato@seudominio.com.br]` nas páginas legais e voltar a exibir no rodapé.
+1. WhatsApp em `NUMERO` no fim do `index.html` e nos links `wa.me`: 5531988961256, com o 9 na frente (informado como 8896-1256). Confirmar com um envio de teste.
+2. E-mail em Gmail; a nota 04 previa e-mail no domínio próprio.
 3. Link do Instagram no rodapé (removido até existir o perfil).
 4. Plataforma de videochamada na política de privacidade ("[a definir]").
-5. Duração da sessão nas Dúvidas.
 6. Domínio definitivo: atualizar `og:url` e `og:image`, retirar `noindex` e criar `robots.txt` e `sitemap.xml`.
 7. Foto profissional da Kharen para a seção Sobre mim.
