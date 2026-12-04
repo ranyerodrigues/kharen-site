@@ -8,7 +8,7 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 1. `index.html`: página única. Estilos e textos ficam no próprio arquivo.
 2. `politica-de-privacidade.html`, `politica-de-cookies.html`, `termos-de-uso.html`.
 3. `fontes/`: Cormorant Garamond (títulos), Jost (texto), Allura (cursiva). Sem fontes externas.
-4. `marca/`: logos, símbolo, ícone, ilustrações provisórias e `kharen-compartilhamento.jpg` (prévia de link, 1200x630).
+4. `marca/`: logos, símbolo, ícone, ilustrações, fotos (`kharen-foto.jpg` no topo, camisa branca e caderno; `kharen-foto-sobre.jpg` em Sobre mim, blazer escuro e modelo de cérebro) e `kharen-compartilhamento.jpg` (prévia de link, 1200x630, com a foto do topo).
 
 ## Identidade
 
@@ -43,6 +43,5 @@ Sem cookies, sem rastreadores, sem chamadas externas. O formulário não guarda 
 2. E-mail em Gmail; a nota 04 previa e-mail no domínio próprio.
 3. Link do Instagram no rodapé (removido até existir o perfil).
 4. Plataforma de videochamada na política de privacidade ("[a definir]").
-6. Domínio definitivo: atualizar `og:url` e `og:image`, retirar `noindex` e criar `robots.txt` e `sitemap.xml`.
-7. Foto profissional da Kharen: hoje o topo usa `marca/kharen-foto.jpg`, uma foto de teste no trabalho atual (capacete e crachá), publicada por decisão do Ranye em 04/12/2026 sabendo que o repositório é público. Trocar pela foto do ensaio (vertical 4:5, cintura para cima, fundo claro) mantendo o mesmo nome de arquivo ou ajustando o `src`.
-8. Agenda on-line (decisão de 04/12/2026: manter a agenda do Google; agenda própria com Supabase adiada para depois do lançamento): no fim do `index.html`, `AGENDA` (link curto, nova aba) e `AGENDA_EMBED` (endereço do código de incorporação, com `?gv=true`). A agenda abre dentro da página só quando a pessoa toca no botão; antes disso, nada é enviado ao Google (é o que a política de cookies promete). Hoje os dois links são da conta de teste do Ranye: trocar pelos da conta da Kharen antes do lançamento. `frame-src` do CSP libera só https://calendar.google.com. O cabeçalho da página do Google é escondido cortando o topo do quadro (função `ajustar`); as alturas valem para a conta de teste e precisam ser medidas de novo com a conta da Kharen.
+5. Domínio definitivo: atualizar `og:url` e `og:image`, retirar `noindex` e criar `robots.txt` e `sitemap.xml`.
+6. Agenda on-line (decisão de 04/12/2026: manter a agenda do Google; agenda própria com Supabase adiada para depois do lançamento): no fim do `index.html`, `AGENDA` (link curto, nova aba) e `AGENDA_EMBED` (endereço do código de incorporação, com `?gv=true`). A agenda abre dentro da página só quando a pessoa toca no botão; antes disso, nada é enviado ao Google (é o que a política de cookies promete). Hoje os dois links são da conta de teste do Ranye: trocar pelos da conta da Kharen antes do lançamento. `frame-src` do CSP libera só https://calendar.google.com. O cabeçalho da página do Google é escondido cortando o topo do quadro (função `ajustar`); as alturas valem para a conta de teste e precisam ser medidas de novo com a conta da Kharen.
