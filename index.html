@@ -578,16 +578,6 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8A8A5C;outline-offset:3
 </div>
 </fieldset>
 </div>
-<fieldset style="margin: 0; padding: 0; border: 0">
-<legend style="display: block; margin: 0 0 8px; font-weight: 500; color: #2E2D17">Melhor período</legend>
-<p style="margin: -4px 0 10px; font-size: 14px; color: #5E5A48">Segunda a sábado, em horário comercial. À noite, conforme a agenda disponível.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; cursor: pointer"><input type="checkbox" name="periodo" value="Manhã" style="accent-color: #4A4A28">Manhã</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; cursor: pointer"><input type="checkbox" name="periodo" value="Tarde" style="accent-color: #4A4A28">Tarde</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; cursor: pointer"><input type="checkbox" name="periodo" value="Noite" style="accent-color: #4A4A28">Noite</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; cursor: pointer"><input type="checkbox" name="periodo" value="Sábado" style="accent-color: #4A4A28">Sábado</label>
-</div>
-</fieldset>
 <details class="f-mais">
 <summary><span>Quer adiantar o motivo da procura? <span style="font-weight: 400; color: #5E5A48">(opcional)</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
 <fieldset style="margin: 0; padding: 0; border: 0">
@@ -725,12 +715,10 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8A8A5C;outline-offset:3
     var nome = form.nome.value.trim();
     var quem = (form.querySelector('input[name=paraquem]:checked')||{}).value || 'Para mim';
     var mod = (form.querySelector('input[name=modalidade]:checked')||{}).value || 'A combinar';
-    var per = Array.prototype.map.call(form.querySelectorAll('input[name=periodo]:checked'), function(i){return i.value;});
     var mot = Array.prototype.map.call(form.querySelectorAll('input[name=motivo]:checked'), function(i){return i.value;});
     var txt = 'Olá, Kharen! Meu nome é ' + nome + '. Gostaria de agendar uma primeira conversa.\n' +
       'Para quem: ' + quem + '\n' +
-      'Atendimento: ' + mod + '\n' +
-      'Melhor período: ' + (per.length ? per.join(', ') : 'a combinar') +
+      'Atendimento: ' + mod +
       (mot.length ? '\nO que me traz: ' + mot.join(', ') : '');
     if(/X/.test(NUMERO)){
       var aviso = document.getElementById('aviso-numero');
