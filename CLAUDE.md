@@ -45,4 +45,4 @@ Sem cookies, sem rastreadores, sem chamadas externas. O formulário não guarda 
 4. Plataforma de videochamada na política de privacidade ("[a definir]").
 6. Domínio definitivo: atualizar `og:url` e `og:image`, retirar `noindex` e criar `robots.txt` e `sitemap.xml`.
 7. Foto profissional da Kharen para a seção Sobre mim.
-8. Agenda on-line: colar o link da página de agendamento do Google Agenda em `AGENDA`, no fim do `index.html`. Vazio, o botão fica escondido. Teste feito com a conta do Ranye; trocar pelo link da conta da Kharen antes do lançamento.
+8. Agenda on-line: no fim do `index.html`, `AGENDA` (link curto, nova aba) e `AGENDA_EMBED` (endereço do código de incorporação, com `?gv=true`). A agenda abre dentro da página só quando a pessoa toca no botão; antes disso, nada é enviado ao Google (é o que a política de cookies promete). Hoje os dois links são da conta de teste do Ranye: trocar pelos da conta da Kharen antes do lançamento. `frame-src` do CSP libera só https://calendar.google.com.
