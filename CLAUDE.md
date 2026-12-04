@@ -1,0 +1,45 @@
+# Site da Kharen Henriques de Oliveira, psicóloga
+
+Site estático (HTML puro, sem build), publicado pelo GitHub Pages em https://ranyerodrigues.github.io/kharen-site/.
+Este repositório é a fonte única do código do site. As decisões do projeto ficam no vault do Obsidian (notas 00 a 13); aqui vai só o que afeta o site.
+
+## Arquivos
+
+1. `index.html`: página única. Estilos e textos ficam no próprio arquivo.
+2. `politica-de-privacidade.html`, `politica-de-cookies.html`, `termos-de-uso.html`.
+3. `fontes/`: Cormorant Garamond (títulos), Jost (texto), Allura (cursiva). Sem fontes externas.
+4. `marca/`: logos, símbolo, ícone, ilustrações provisórias e `kharen-compartilhamento.jpg` (prévia de link, 1200x630).
+
+## Identidade
+
+1. Nome no texto: Kharen Henriques de Oliveira. Marca visual: "Kharen Oliveira".
+2. Sempre "psicóloga" e "CRP-MG 04/80396" em toda página.
+3. Formação: Psicologia (Faculdade Pitágoras de Ipatinga, 2024) e pós-graduação em Psicanálise Clínica (Facuminas).
+4. Diferencial: mais de 10 anos de cuidado na Enfermagem, apresentados como trajetória, nunca como experiência clínica em psicologia. Não citar empresas ou obras.
+5. Público: adolescentes (com o responsável legal), adultos e idosos. Sem atendimento a crianças.
+6. On-line para todo o Brasil e presencial em Ipatinga-MG.
+7. Fase 1: atendimentos à noite e aos sábados (o formulário só oferece esses períodos).
+
+## Regras de texto
+
+1. Termo principal: "terapia". Nunca "psicoterapia" nem "telemedicina".
+2. "Análise" aparece uma única vez como sinônimo (seção Abordagem).
+3. Tratamento por "você". Evitar "te" e marcadores como "(a)".
+4. Sem promessa de cura, prazo ou resultado. Sem depoimentos. Sem preço ou desconto.
+5. "Especialista" e "psicanalista" não são usados no site enquanto não houver título ou formação que os sustente. Os arquivos `kharen-logo-horizontal-*` e `kharen-logo-vertical-oliva` ainda trazem "Psicanalista" desenhado no logo: não usar no site.
+6. Aviso de que não é serviço de emergência (CVV 188, SAMU 192) deve permanecer.
+7. Texto oficial é da Kharen (nota 10 do vault): mudanças de conteúdo precisam da aprovação dela.
+
+## Privacidade
+
+Sem cookies, sem rastreadores, sem chamadas externas. O formulário não guarda dados: monta a mensagem e abre o WhatsApp. Qualquer mudança nisso exige atualizar as três páginas legais.
+
+## Pendências antes do lançamento
+
+1. Número do WhatsApp em `NUMERO` no fim do `index.html` (formato 55 + DDD + número).
+2. E-mail de contato: substituir `[contato@seudominio.com.br]` nas páginas legais e voltar a exibir no rodapé.
+3. Link do Instagram no rodapé (removido até existir o perfil).
+4. Plataforma de videochamada na política de privacidade ("[a definir]").
+5. Duração da sessão nas Dúvidas.
+6. Domínio definitivo: atualizar `og:url` e `og:image`, retirar `noindex` e criar `robots.txt` e `sitemap.xml`.
+7. Foto profissional da Kharen para a seção Sobre mim.
