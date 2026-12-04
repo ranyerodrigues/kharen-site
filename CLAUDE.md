@@ -18,10 +18,10 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 4. Diferencial: mais de 10 anos de cuidado na Enfermagem, apresentados como trajetória, nunca como experiência clínica em psicologia. Não citar empresas ou obras.
 5. Público: adolescentes (com o responsável legal), adultos e idosos. Sem atendimento a crianças.
 6. On-line para todo o Brasil e presencial em Ipatinga-MG.
-7. Horário: segunda a sábado, em horário comercial; à noite conforme a agenda (decisão de 04/12/2026, substitui "só noite e sábado" da nota 02).
-8. Sessões de 30 ou 50 minutos.
+7. Horário: segunda a sábado, em horário comercial; à noite conforme a agenda (decisão de 04/12/2026: a Kharen sai do emprego no lançamento; substitui "só noite e sábado" da nota 02).
+8. Sessões de 50 minutos (decisão de 04/12/2026).
 9. Contato: WhatsApp (31) 98896-1256 e kharenoliveirapsi@gmail.com.
-10. Preço não aparece no site (Código de Ética, art. 20, "d", e decisão da nota 02). Valores são informados no primeiro contato.
+10. Preço não aparece no site (Código de Ética, art. 20, "d", e decisão da nota 02). Valores são informados no primeiro contato. Tabela de valores ainda em elaboração (04/12/2026).
 
 ## Regras de texto
 
