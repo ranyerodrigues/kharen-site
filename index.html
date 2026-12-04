@@ -104,11 +104,6 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8A8A5C;outline-offset:3
 
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .f-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.f-mais{border-top:1px solid #E2D8CA;border-bottom:1px solid #E2D8CA}
-.f-mais>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;font-weight:500;color:#2E2D17}
-.f-mais>summary svg{transition:transform .25s ease;flex:0 0 auto}
-.f-mais[open]>summary svg{transform:rotate(180deg)}
-.f-mais>fieldset{padding:0 0 18px !important}
 @media(max-width:620px){.f-duo{grid-template-columns:1fr;gap:20px}#form-agendar label[style*="999px"]{padding:0 12px !important;gap:6px !important}}
 
 .sit-panel{position:relative;overflow:hidden;margin-top:56px;padding:64px 48px 48px;border-radius:32px;background:linear-gradient(165deg,#F7F0E6 0%,#EFE4D4 100%);border:1px solid #E6D8C4}
@@ -578,28 +573,6 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8A8A5C;outline-offset:3
 </div>
 </fieldset>
 </div>
-<details class="f-mais">
-<summary><span>Quer adiantar o motivo da procura? <span style="font-weight: 400; color: #5E5A48">(opcional)</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-<fieldset style="margin: 0; padding: 0; border: 0">
-<legend class="vh">Motivo da procura (opcional)</legend>
-<p style="margin: 0 0 10px; font-size: 14px; color: #5E5A48">Não é preciso detalhar: isso conversamos no primeiro encontro.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px">
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Ansiedade e inseguranças" style="accent-color: #4A4A28">Ansiedade e inseguranças</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Estresse e sobrecarga" style="accent-color: #4A4A28">Estresse e sobrecarga</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Cansaço e desânimo" style="accent-color: #4A4A28">Cansaço e desânimo</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Relacionamentos" style="accent-color: #4A4A28">Relacionamentos</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Trabalho ou escola" style="accent-color: #4A4A28">Trabalho ou escola</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Autoestima" style="accent-color: #4A4A28">Autoestima</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Luto e perdas" style="accent-color: #4A4A28">Luto e perdas</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Limites" style="accent-color: #4A4A28">Limites</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Culpa, medo ou tristeza" style="accent-color: #4A4A28">Culpa, medo ou tristeza</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Padrões que se repetem" style="accent-color: #4A4A28">Padrões que se repetem</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Decisões importantes" style="accent-color: #4A4A28">Decisões importantes</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Autoconhecimento" style="accent-color: #4A4A28">Autoconhecimento</label>
-<label style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #E2D8CA; background: #FFFFFF; font-size: 15px; cursor: pointer"><input type="checkbox" name="motivo" value="Prefiro contar na conversa" style="accent-color: #4A4A28">Prefiro contar na conversa</label>
-</div>
-</fieldset>
-</details>
 <label style="display: flex; align-items: flex-start; gap: 10px; font-size: 15px; color: #4F4C3C; cursor: pointer"><input type="checkbox" name="consentimento" required style="margin-top: 5px; accent-color: #4A4A28"><span>Li a <a href="politica-de-privacidade.html">Política de Privacidade</a> e autorizo o uso destas informações apenas para responder ao meu contato.</span></label>
 <button type="submit" style="align-self: flex-start; min-height: 54px; padding: 0 30px; border-radius: 999px; border: 0; background: #4A4A28; color: #FFFFFF; font: inherit; font-weight: 500; letter-spacing: 0.04em; cursor: pointer">Enviar pelo WhatsApp</button>
 <p id="aviso-numero" hidden style="margin: 0; font-size: 14px; color: #7A3B1E">Prévia: o número do WhatsApp ainda não foi configurado.</p>
@@ -715,11 +688,9 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8A8A5C;outline-offset:3
     var nome = form.nome.value.trim();
     var quem = (form.querySelector('input[name=paraquem]:checked')||{}).value || 'Para mim';
     var mod = (form.querySelector('input[name=modalidade]:checked')||{}).value || 'A combinar';
-    var mot = Array.prototype.map.call(form.querySelectorAll('input[name=motivo]:checked'), function(i){return i.value;});
     var txt = 'Olá, Kharen! Meu nome é ' + nome + '. Gostaria de agendar uma primeira conversa.\n' +
       'Para quem: ' + quem + '\n' +
-      'Atendimento: ' + mod +
-      (mot.length ? '\nO que me traz: ' + mot.join(', ') : '');
+      'Atendimento: ' + mod;
     if(/X/.test(NUMERO)){
       var aviso = document.getElementById('aviso-numero');
       if(aviso){ aviso.hidden = false; }
