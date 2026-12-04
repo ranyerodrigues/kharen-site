@@ -19,7 +19,7 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 5. Público: adolescentes (com o responsável legal), adultos e idosos. Sem atendimento a crianças.
 6. On-line para todo o Brasil e presencial em Ipatinga-MG.
 7. Horário: segunda a sábado, em horário comercial; à noite conforme a agenda (decisão de 04/12/2026: a Kharen sai do emprego no lançamento; substitui "só noite e sábado" da nota 02).
-8. Sessões de 50 minutos (decisão de 04/12/2026).
+8. Sessões de 45 minutos (decisão de 04/12/2026, substitui os 50 minutos definidos antes no mesmo dia).
 9. Contato: WhatsApp (31) 98896-1256 e kharenoliveirapsi@gmail.com.
 10. Preço não aparece no site (Código de Ética, art. 20, "d", e decisão da nota 02). Valores são informados no primeiro contato. Tabela de valores ainda em elaboração (04/12/2026).
 
@@ -45,4 +45,4 @@ Sem cookies, sem rastreadores, sem chamadas externas. O formulário não guarda 
 4. Plataforma de videochamada na política de privacidade ("[a definir]").
 6. Domínio definitivo: atualizar `og:url` e `og:image`, retirar `noindex` e criar `robots.txt` e `sitemap.xml`.
 7. Foto profissional da Kharen para a seção Sobre mim.
-8. Agenda on-line: no fim do `index.html`, `AGENDA` (link curto, nova aba) e `AGENDA_EMBED` (endereço do código de incorporação, com `?gv=true`). A agenda abre dentro da página só quando a pessoa toca no botão; antes disso, nada é enviado ao Google (é o que a política de cookies promete). Hoje os dois links são da conta de teste do Ranye: trocar pelos da conta da Kharen antes do lançamento. `frame-src` do CSP libera só https://calendar.google.com.
+8. Agenda on-line: no fim do `index.html`, `AGENDA` (link curto, nova aba) e `AGENDA_EMBED` (endereço do código de incorporação, com `?gv=true`). A agenda abre dentro da página só quando a pessoa toca no botão; antes disso, nada é enviado ao Google (é o que a política de cookies promete). Hoje os dois links são da conta de teste do Ranye: trocar pelos da conta da Kharen antes do lançamento. `frame-src` do CSP libera só https://calendar.google.com. O cabeçalho da página do Google é escondido cortando o topo do quadro (função `ajustar`); as alturas valem para a conta de teste e precisam ser medidas de novo com a conta da Kharen.
