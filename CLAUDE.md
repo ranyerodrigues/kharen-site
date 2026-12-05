@@ -41,7 +41,7 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 ## Regras de texto
 
 1. Termo principal: "terapia". Nunca "psicoterapia" nem "telemedicina".
-2. "Análise" não aparece mais como sinônimo (o parágrafo saiu em 05/12/2026). A seção Abordagem se chama "Minha abordagem: psicanálise clínica" e explica, em linguagem simples, a ideia de que parte do sofrimento vem do que não percebemos conscientemente (texto base enviado em 05/12/2026). Sem comparar com outras abordagens.
+2. "Análise" não aparece mais como sinônimo (o parágrafo saiu em 05/12/2026). A seção Abordagem se chama "Minha abordagem: psicanálise clínica" e usa o texto da Kharen sem alterações (aprovado em 05/12/2026: "Nem sempre aquilo que nos faz sofrer está inteiramente claro para nós..."). Não simplificar nem reescrever. Sem comparar com outras abordagens.
 3. Tratamento por "você". Evitar "te" e marcadores como "(a)".
 4. Sem promessa de cura, prazo ou resultado. Sem depoimentos. Sem preço ou desconto.
 5. "Especialista" e "psicanalista" não são usados no site enquanto não houver título ou formação que os sustente. Os arquivos `kharen-logo-horizontal-*` e `kharen-logo-vertical-oliva` ainda trazem "Psicanalista" desenhado no logo: não usar no site.
