@@ -16,14 +16,14 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 
 ## Direção visual (aprovada em 05/12/2026, segunda revisão)
 
-1. Cor principal Argila (#9A5B43; escura #7A4433; média #B06C50). Ela aparece só em pontos pequenos: botões, ícones, números, a coluna do topo e links. Áreas grandes ficam em tons claros (rosado #FBF4EF a #F4E4D9; fundo geral #FFFDFB). O único bloco escuro é o de agendamento (café #6A4536 a #563629).
-2. Oliva (#5E6B4A) é a cor secundária: o destaque em itálico do título ("escutar") e o logo, que continua oliva. Se a Kharen quiser o logo em argila, criar a versão antes de trocar.
+1. Paleta Sálvia (aprovada em 05/12/2026, substitui a Argila do mesmo dia). Sálvia #4E6A57 (botões, ícones, links), escura #3A5142 (rodapé), média #6A8872, clara #8FA595. Neutros levemente esverdeados: fundos #F7F8F4, #EEF2EC e #F4F6F0 a #E3EBE2 (topo); linhas #E1E7DF; títulos #26332B; texto #4A544D. A troca de cores é feita pelo mapa de cores do script de paleta (scratchpad), nunca à mão cor por cor.
+2. Acento quente em argila suave, só em doses pequenas: o itálico do título ("escutar", #96604A) e as linhas finas (#C08B70). Logo e ilustração do "Como funciona" ganharam versões em sálvia (`kharen-logo-cabecalho-salvia.svg`, `kharen-ilustracao-mesa-salvia.svg`); os arquivos oliva continuam na pasta.
 3. Topo com profundidade: três pilares (foto do topo, foto do Sobre e coluna argila com o símbolo) em perspectiva, selos de vidro ("Escuta acolhedora", "Psicanálise clínica", "On-line e presencial") e sombra no chão. A cena gira no máximo cerca de 7 graus seguindo o mouse, só em computador; no celular fica parada.
 4. Valores com título à esquerda e ícones em bloco com relevo; Sobre com duas fotos sobrepostas e o texto em etapas 01, 02 e 03; cartões com sombra em camadas.
-5. A frase "A Enfermagem me ensinou a cuidar..." tem faixa própria, em degradê rosado claro com letras argila escuras: é o elemento autoral do site.
+5. A frase "A Enfermagem me ensinou a cuidar..." tem faixa própria em sálvia, com letras claras: é o elemento autoral do site. O bloco de agendamento é o outro bloco escuro (sálvia #46604F a #344A3C).
 6. Movimento: selos flutuando devagar, entrada das seções com leve inclinação, giro da cena do topo. Tudo desliga com "reduzir movimento".
 7. Fotos: a foto do Sobre aparece também no topo, provisoriamente. Com fotos novas do consultório, cada lugar recebe uma foto diferente.
-8. A imagem de compartilhamento (`kharen-compartilhamento-v2.jpg`) ainda está nas cores antigas: refazer em argila.
+8. A imagem de compartilhamento (`kharen-compartilhamento-v2.jpg`) ainda está nas cores antigas (oliva): refazer em sálvia.
 
 ## Identidade
 
