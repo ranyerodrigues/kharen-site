@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Ilustração de um iceberg: uma pequena ponta acima da água e uma parte muito maior abaixo">
+<title>Iceberg: a ponta acima da água e a parte maior abaixo</title>
+<defs>
+<linearGradient id="agua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7E8D6"/><stop offset="1" stop-color="#D9DBC4"/></linearGradient>
+</defs>
+<rect width="420" height="300" fill="#F8F8F2"/>
+<rect y="112" width="420" height="188" fill="url(#agua)"/>
+<!-- parte submersa -->
+<path d="M168 112l-30 34-14 50 20 46 56 32 60-12 38-46-6-56-32-48z" fill="#F0F0E6" fill-opacity=".75" stroke="#A3A983" stroke-width="2.5" stroke-dasharray="6 6" stroke-linejoin="round"/>
+<!-- ponta visível -->
+<path d="M168 112l20-40 12 12 22-38 16 30 22 36z" fill="#FFFFFF" stroke="#5B6339" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M222 46l-6 30 12 10" fill="none" stroke="#A3A983" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- linha da água -->
+<path d="M0 112H420" stroke="#7C8455" stroke-width="2.5"/>
+<path d="M40 130c8-4 16-4 24 0M330 140c8-4 16-4 24 0M70 220c8-4 16-4 24 0M330 238c8-4 16-4 24 0" fill="none" stroke="#B5B994" stroke-width="2" stroke-linecap="round"/>
+<!-- pássaros -->
+<path d="M70 58c5-5 10-5 14 0c4-5 9-5 14 0M322 44c4-4 8-4 11 0c3-4 7-4 11 0" fill="none" stroke="#7C8455" stroke-width="2" stroke-linecap="round"/>
+</svg>

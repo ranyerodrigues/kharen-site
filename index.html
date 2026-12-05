@@ -305,7 +305,9 @@ header{background:rgba(255,255,255,.82) !important;border-bottom:0 !important;ba
 .etapas li{display:grid;grid-template-columns:44px 1fr;gap:6px}
 .etapas .n{font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1;color:#A3A983}
 .etapas li>div{padding-left:18px;border-left:2px solid #E5E5D8}
-.etapas .et{margin:0 0 4px;font-weight:500;color:#2A2C1E}
+.etapas .et{margin:0 0 2px;font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;line-height:1.2;color:#2A2C1E}
+.etapas .es{margin:0 0 8px !important;font-weight:500;color:#2A2C1E !important}
+.etapas p+p:not(.es){margin-top:10px !important}
 .etapas p:not(.et){margin:0;color:#4E5042;font-size:16px}
 .sobre-img{box-shadow:none}
 /* elevação geral */
@@ -434,6 +436,9 @@ body,body>div{background:#FFFFFF !important}
 .ab-fig figcaption{margin-top:12px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;line-height:1.4;color:#7E8070}
 @media(max-width:860px){.ab-fig{margin:22px 0 6px}}
 </style>
+<style>
+@media(min-width:900px){#sobre{align-items:flex-start !important}.comp{position:sticky;top:110px}}
+</style>
 </head>
 <body>
 <div style="font-family: Jost, system-ui, sans-serif; font-weight: 400; color: #2C2E22; background: #F8F8F2; font-size: 17px; line-height: 1.7">
@@ -502,7 +507,7 @@ body,body>div{background:#FFFFFF !important}
 <div class="ab-a">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(32px, 3.4vw, 44px); line-height: 1.1; color: #2A2C1E">Minha abordagem: psicanálise clínica</h2>
 <figure class="ab-fig">
-<img src="marca/kharen-ilustracao-diva-oliva.svg" alt="Ilustração de um consultório com divã, poltrona e um quadro de iceberg na parede: só uma pequena parte fica acima da água" width="420" height="300">
+<img src="marca/kharen-ilustracao-iceberg-oliva.svg" alt="Ilustração de um iceberg: uma pequena ponta acima da água e uma parte muito maior abaixo" width="420" height="300">
 <figcaption>Como um iceberg: o que aparece é só uma parte.</figcaption>
 </figure>
 </div>
@@ -523,7 +528,7 @@ body,body>div{background:#FFFFFF !important}
 </div>
 <div style="position: relative; flex: 999 1 460px; min-width: 0; max-width: 620px">
 <h2 style="margin: 0 0 20px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(32px, 3.4vw, 44px); line-height: 1.1; color: #2A2C1E">Minha trajetória</h2>
-<ol class="etapas"><li><span class="n">01</span><div><p class="et">Enfermagem</p><p>Minha história começou na Enfermagem. Foram mais de 10 anos entre hospitais e, depois, na Enfermagem do Trabalho, acompanhando pessoas em momentos delicados e o dia a dia de empresas e obras.</p></div></li><li><span class="n">02</span><div><p class="et">Psicologia</p><p>Nesse percurso, percebi que existem dores silenciosas, conflitos e sentimentos que nenhum exame mostra. Foi assim que a Psicologia entrou na minha história: sou formada pela Faculdade Pitágoras de Ipatinga, com pós-graduação em Psicanálise Clínica pela Facuminas.</p></div></li><li><span class="n">03</span><div><p class="et">Hoje</p><p>Hoje, uno minha experiência no cuidado à escuta psicológica, com o propósito de oferecer um espaço acolhedor, ético e respeitoso, onde cada pessoa possa ser ouvida em sua singularidade, com estudo contínuo e supervisão clínica.</p></div></li></ol>
+<ol class="etapas"><li><span class="n">01</span><div><h3 class="et">Enfermagem</h3><p class="es">Uma trajetória construída no cuidado à saúde.</p><p>Minha trajetória profissional teve início na Enfermagem, área em que acumulei mais de dez anos de experiência, atuando em ambientes hospitalares e, posteriormente, na Enfermagem do Trabalho. Essa vivência proporcionou contato direto com diferentes realidades humanas, situações de vulnerabilidade e os desafios relacionados à saúde em contextos individuais e organizacionais.</p></div></li><li><span class="n">02</span><div><h3 class="et">Psicologia</h3><p class="es">Uma compreensão ampliada do sofrimento humano.</p><p>Ao longo dessa trajetória, percebi que a experiência do sofrimento ultrapassa as manifestações físicas e envolve dimensões emocionais e subjetivas que nem sempre são visíveis ou facilmente expressas. Esse entendimento despertou meu interesse pela Psicologia e direcionou minha formação para uma compreensão mais ampla do ser humano.</p><p>Sou graduada em Psicologia pela Faculdade Pitágoras de Ipatinga e pós-graduada em Psicanálise Clínica pela Facuminas.</p></div></li><li><span class="n">03</span><div><h3 class="et">Hoje</h3><p class="es">Uma prática clínica fundamentada na escuta e na singularidade.</p><p>Atualmente, dedico minha atuação à Psicologia Clínica, com orientação psicanalítica, integrando uma trajetória consolidada na área da saúde a uma prática fundamentada na escuta, na investigação da subjetividade e na compreensão dos processos inconscientes.</p><p>O trabalho clínico é conduzido com responsabilidade ética e aprimoramento teórico contínuo, buscando oferecer um espaço de escuta qualificada, no qual cada pessoa possa elaborar suas questões, reconhecendo os aspectos que constituem sua trajetória e sua forma particular de vivenciar o mundo.</p></div></li></ol>
 <div id="registro" class="reg-card">
 <div class="reg-giro">
 <div class="reg-face reg-frente">
