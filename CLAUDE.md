@@ -8,7 +8,7 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 1. `index.html`: página única. Estilos e textos ficam no próprio arquivo.
 2. `politica-de-privacidade.html`, `politica-de-cookies.html`, `termos-de-uso.html`.
 3. `fontes/`: Cormorant Garamond (títulos), Jost (texto), Allura (cursiva). Sem fontes externas.
-4. `marca/`: logos, símbolo, ícone, ilustrações, fotos (`kharen-foto.jpg` no topo, camisa branca e caderno; `kharen-foto-sobre.jpg` em Sobre mim, blazer escuro e modelo de cérebro) e `kharen-compartilhamento.jpg` (prévia de link, 1200x630, com a foto do topo).
+4. `marca/`: logos, símbolo, ícone, ilustrações, fotos (`kharen-foto-topo.jpg` no topo, camisa branca e caderno; `kharen-foto-sobre.jpg` em Sobre mim, blazer escuro e modelo de cérebro) e `kharen-compartilhamento-v2.jpg` (prévia de link, 1200x630, com a foto do topo).
 
 ## Identidade
 
