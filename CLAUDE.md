@@ -29,7 +29,7 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 2. Sempre "psicóloga" e "CRP-MG 04/80396" em toda página.
 3. Formação: Psicologia (Faculdade Pitágoras de Ipatinga, 2024) e pós-graduação em Psicanálise Clínica (Facuminas).
 4. Diferencial: mais de 10 anos de cuidado na Enfermagem, apresentados como trajetória, nunca como experiência clínica em psicologia. Não citar empresas ou obras.
-5. Público: adolescentes (com o responsável legal), adultos e idosos. Sem atendimento a crianças.
+5. Público: adolescentes (com o responsável legal), jovens e adultos (decisão de 05/12/2026: não anunciar atendimento a idosos). Sem atendimento a crianças.
 6. On-line para todo o Brasil e presencial em Ipatinga-MG.
 7. Horário: segunda a sábado, em horário comercial; à noite conforme a agenda (decisão de 04/12/2026: a Kharen sai do emprego no lançamento; substitui "só noite e sábado" da nota 02).
 8. Sessões de 45 minutos (decisão de 04/12/2026, substitui os 50 minutos definidos antes no mesmo dia).
