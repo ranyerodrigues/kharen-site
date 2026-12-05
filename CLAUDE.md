@@ -45,6 +45,7 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 5. "Especialista" e "psicanalista" não são usados no site enquanto não houver título ou formação que os sustente. Os arquivos `kharen-logo-horizontal-*` e `kharen-logo-vertical-oliva` ainda trazem "Psicanalista" desenhado no logo: não usar no site.
 6. Aviso de que não é serviço de emergência (CVV 188, SAMU 192) deve permanecer.
 7. Texto oficial é da Kharen (nota 10 do vault): mudanças de conteúdo precisam da aprovação dela.
+8. Dúvidas (aprovado em 05/12/2026): seis perguntas, só as que o resto do site não responde (primeira sessão, tempo de terapia, sigilo, adolescentes, valor, recibo). Não voltar a listar o que já aparece em outras seções.
 
 ## Privacidade
 
