@@ -14,6 +14,15 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 7. `.claude/skills/` (copiadas em 05/12/2026): skills de design e animação de Emil Kowalski (github.com/emilkowalski/skills, MIT); `impeccable` (github.com/pbakaus/impeccable, Apache 2.0; o motor de verificação é baixado do GitHub no primeiro uso e o gancho automático fica desligado); `design-taste-frontend` (github.com/Leonxlnx/taste-skill, MIT, sem a pasta `assets` de 38 MB com fotos e renders de banco, que não servem aqui); `frontend-design` e `webapp-testing` (github.com/anthropics/skills). Valem as regras deste arquivo quando houver conflito: movimento calmo, sem bibliotecas externas, fotos reais da Kharen (nunca fotos de banco), textos aprovados por ela e respeito a "reduzir movimento" (público ansioso).
 8. `.mcp.json`: servidor MCP do Playwright (navegador sem janela, usa o Chromium já instalado em /opt/pw-browsers). Ele não abre arquivos locais (`file:`); use um endereço publicado ou um servidor local.
 
+## Direção visual (05/12/2026, aprovada pelo Ranye; falta a Kharen)
+
+1. Menos enfeite: sem manchas de fundo, sem rótulos em maiúsculas acima dos títulos, sem ícones em círculo nos valores, nas situações e nos cartões de "Como funciona".
+2. Destaque em itálico marrom (#7A5C43) em uma palavra do título do topo ("escutar").
+3. A frase "A Enfermagem me ensinou a cuidar..." tem faixa própria em oliva entre Sobre mim e Terapia: é o elemento autoral do site.
+4. Abordagem em duas colunas, texto alinhado à esquerda, linhas de até cerca de 60 caracteres.
+5. No celular, a foto vem antes do título no topo.
+6. Movimento: só a forma que respira atrás da foto, a entrada curta do topo, a revelação das seções e a profundidade ao rolar. Sem inclinação 3D e sem movimento em elementos que não são clicáveis.
+
 ## Identidade
 
 1. Nome no texto: Kharen Henriques de Oliveira. Marca visual: "Kharen Oliveira".
