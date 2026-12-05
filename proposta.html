@@ -363,7 +363,20 @@ document.addEventListener('DOMContentLoaded',function(){
 html[data-cor="salvia"]{--cor:#4E6A57;--cor-esc:#3A5142;--cor-cl:#97AB99;--dest:#8A6548;--cor-med:#5E7C67;--fa:#F3F3EC;--fb:#E4EAE1}
 html[data-cor="petroleo"]{--cor:#2F5560;--cor-esc:#223F48;--cor-cl:#80A0A5;--dest:#8C6449;--cor-med:#3E6874;--fa:#F2F2EE;--fb:#E3E9E7}
 html[data-cor="lilas"]{--cor:#5D536F;--cor-esc:#453E54;--cor-cl:#A69CB6;--dest:#8C6676;--cor-med:#6E6482;--fa:#F5F2F2;--fb:#EAE4EA}
-html[data-cor="argila"]{--cor:#7A4E3A;--cor-esc:#5C3A2B;--cor-cl:#BC9883;--dest:#5E6B4A;--cor-med:#8C5D47;--fa:#F7F1EB;--fb:#F0E2D7}
+html[data-cor="argila"]{--cor:#9A5B43;--cor-esc:#7A4433;--cor-cl:#D2AD97;--dest:#5E6B4A;--cor-med:#B06C50;--fa:#FBF4EF;--fb:#F4E4D9}
+/* Argila: cor forte só em pontos pequenos; áreas grandes em tons claros */
+html[data-cor="argila"] .faixa-cit{background:linear-gradient(160deg,#F7EAE1 0%,#EFDACD 100%);color:#5C3626}
+html[data-cor="argila"] .faixa-cit footer{color:#8A5A45}
+html[data-cor="argila"] .faixa-cit footer::before{background:#9A5B43}
+html[data-cor="argila"] .ag-box{background:linear-gradient(160deg,#5A3A2E 0%,#46302A 100%) !important}
+html[data-cor="argila"] footer[style]{background:#F6ECE4 !important;color:#6B5246 !important}
+html[data-cor="argila"] footer[style] a,html[data-cor="argila"] footer[style] [style*="color: #DCD4C3"]{color:#6B5246 !important}
+html[data-cor="argila"] footer[style] p[style*="#FFFFFF"]{color:#3E2A22 !important}
+html[data-cor="argila"] footer[style] *{border-color:#EADBD0 !important}
+html[data-cor="argila"] footer[style] img[src*="claro"]{filter:brightness(.38) sepia(.5) saturate(1.4) hue-rotate(-12deg)}
+html[data-cor="argila"] .tile{color:#9A5B43;background:linear-gradient(180deg,#FDF8F4,#F3E3D8)}
+html[data-cor="argila"] .seta{background:#F4E4D9}
+html[data-cor="argila"] body,html[data-cor="argila"] body>div{background:#FFFDFB !important}
 .cores{position:fixed;left:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 16px;border-radius:999px;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);box-shadow:0 2px 4px rgba(0,0,0,.06),0 16px 36px rgba(0,0,0,.16);font:500 13px/1 Jost,system-ui,sans-serif;color:#2B2A1E}
 .cores button{width:30px;height:30px;border-radius:50%;border:3px solid #FFFFFF;box-shadow:0 0 0 1px rgba(0,0,0,.15);cursor:pointer;padding:0}
 .cores button[aria-pressed="true"]{box-shadow:0 0 0 2px #2B2A1E}
@@ -888,7 +901,7 @@ html[data-cor="argila"]{--cor:#7A4E3A;--cor-esc:#5C3A2B;--cor-cl:#BC9883;--dest:
   });
 })();
 </script>
-<div class="cores" role="group" aria-label="Testar cor principal"><span id="cor-nome">Oliva (atual)</span><button type="button" data-k="oliva" style="background:#4A4A28" aria-label="Oliva (atual)" title="Oliva (atual)" aria-pressed="true"></button><button type="button" data-k="salvia" style="background:#4E6A57" aria-label="Sálvia" title="Sálvia" aria-pressed="false"></button><button type="button" data-k="petroleo" style="background:#2F5560" aria-label="Azul-petróleo" title="Azul-petróleo" aria-pressed="false"></button><button type="button" data-k="lilas" style="background:#5D536F" aria-label="Lilás acinzentado" title="Lilás acinzentado" aria-pressed="false"></button><button type="button" data-k="argila" style="background:#7A4E3A" aria-label="Argila" title="Argila" aria-pressed="false"></button></div>
+<div class="cores" role="group" aria-label="Testar cor principal"><span id="cor-nome">Oliva (atual)</span><button type="button" data-k="oliva" style="background:#4A4A28" aria-label="Oliva (atual)" title="Oliva (atual)" aria-pressed="true"></button><button type="button" data-k="salvia" style="background:#4E6A57" aria-label="Sálvia" title="Sálvia" aria-pressed="false"></button><button type="button" data-k="petroleo" style="background:#2F5560" aria-label="Azul-petróleo" title="Azul-petróleo" aria-pressed="false"></button><button type="button" data-k="lilas" style="background:#5D536F" aria-label="Lilás acinzentado" title="Lilás acinzentado" aria-pressed="false"></button><button type="button" data-k="argila" style="background:#9A5B43" aria-label="Argila" title="Argila" aria-pressed="false"></button></div>
 <script>
 (function(){
   var h=document.documentElement,bs=[].slice.call(document.querySelectorAll('.cores button')),nm=document.getElementById('cor-nome');
@@ -898,7 +911,7 @@ html[data-cor="argila"]{--cor:#7A4E3A;--cor-esc:#5C3A2B;--cor-cl:#BC9883;--dest:
     history.replaceState(null,'',k==='oliva'?location.pathname:'?cor='+k);
   }
   bs.forEach(function(b){b.addEventListener('click',function(){usar(b.dataset.k);});});
-  var q=(location.search.match(/cor=(\w+)/)||[])[1]; if(q&&bs.some(function(b){return b.dataset.k===q;})) usar(q);
+  var q=(location.search.match(/cor=(\w+)/)||[])[1]; if(!q) q='argila'; if(q&&bs.some(function(b){return b.dataset.k===q;})) usar(q);
 })();
 </script>
 </body>
