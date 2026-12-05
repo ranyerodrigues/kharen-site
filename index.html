@@ -386,6 +386,43 @@ body,body>div{background:#FFFFFF !important}
 @media(prefers-reduced-motion:reduce){.reg-giro{transition:none}}
 @media(hover:hover) and (pointer:fine){.reg-card:hover{transform:none !important}}
 </style>
+<style>
+/* Proposta: situações em acordeão com entrada em 3D */
+.ac-lista{display:flex !important;flex-direction:column;gap:14px;max-width:860px;margin:0 auto;perspective:1400px}
+.sit-grupo.ac{padding:0 !important;border-radius:24px !important;background:#FFFFFF !important;box-shadow:0 1px 2px rgba(42,44,30,.05),0 8px 20px rgba(42,44,30,.06) !important;transition:transform .5s cubic-bezier(.23,1,.32,1),box-shadow .5s cubic-bezier(.23,1,.32,1)}
+.sit-grupo.ac.aberto{transform:translateY(-2px);box-shadow:0 1px 2px rgba(42,44,30,.06),0 14px 30px rgba(42,44,30,.10),0 40px 70px rgba(42,44,30,.12) !important}
+.sg-h{margin:0;font:inherit}
+.sg-bt{display:flex;align-items:center;gap:18px;width:100%;padding:22px 26px;border:0;border-radius:24px;background:none;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.sg-bt:focus-visible{outline:3px solid #A3A983;outline-offset:2px}
+.sg-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.sg-tx .sg-t{display:block;margin:0}
+.sg-tx .sg-d{display:block;margin:0}
+.sg-n{flex:0 0 auto;font-size:13px;color:#7E8070;white-space:nowrap}
+.sg-mais{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:#F0F0E6 linear-gradient(#5B6339,#5B6339) center/12px 1.6px no-repeat;position:relative;transition:transform .45s cubic-bezier(.23,1,.32,1),background-color .3s}
+.sg-mais::after{content:"";position:absolute;inset:0;background:linear-gradient(#5B6339,#5B6339) center/1.6px 12px no-repeat;transition:opacity .3s}
+.aberto .sg-mais{transform:rotate(180deg);background-color:#E2E3CF}
+.aberto .sg-mais::after{opacity:0}
+.sg-corpo{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.23,1,.32,1)}
+.sg-corpo>div{overflow:hidden;min-height:0}
+.aberto .sg-corpo{grid-template-rows:1fr}
+.ac .sit-lista{margin:0;padding:0 26px 18px 104px;perspective:900px}
+.ac .sit-item{display:block;padding:14px 0 !important;border-top:1px solid #E5E5D8 !important;opacity:0;transform:rotateX(-80deg);transform-origin:50% 0;transition:opacity .3s ease,transform .3s ease}
+.aberto .sit-item{opacity:1;transform:none;transition:opacity .5s cubic-bezier(.23,1,.32,1),transform .7s cubic-bezier(.23,1,.32,1)}
+.aberto .sit-item:nth-child(1){transition-delay:.12s}
+.aberto .sit-item:nth-child(2){transition-delay:.24s}
+.aberto .sit-item:nth-child(3){transition-delay:.36s}
+.ac .ft{margin:0 0 2px}
+@media(max-width:620px){
+ .sg-bt{gap:14px;padding:18px 16px}
+ .sg-n{display:none}
+ .ac .sit-lista{padding:0 16px 12px 16px}
+ .sg-mais{width:32px;height:32px}
+}
+@media(prefers-reduced-motion:reduce){
+ .sit-grupo.ac,.sg-corpo,.ac .sit-item,.sg-mais{transition:none !important}
+ .ac .sit-item{transform:none}
+}
+</style>
 </head>
 <body>
 <div style="font-family: Jost, system-ui, sans-serif; font-weight: 400; color: #2C2E22; background: #F8F8F2; font-size: 17px; line-height: 1.7">
@@ -496,102 +533,22 @@ body,body>div{background:#FFFFFF !important}
 <h2 class="sp-t">Em quais situações a terapia pode ajudar?</h2>
 <p class="sp-sub">Um espaço individual e sigiloso para falar do que você sente. Algumas situações comuns, com exemplos do dia a dia:</p>
 </div>
-<div class="sit-grupos rv">
-<div class="sit-grupo">
-<div class="sg-cab">
-<span class="sg-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
-<div>
-<h4 class="sg-t">Emoções do dia a dia</h4>
-<span class="sg-linha" aria-hidden="true"></span>
-<p class="sg-d">Quando o que você sente começa a pesar na rotina.</p>
+<div class="sit-grupos ac-lista">
+<div class="sit-grupo ac aberto">
+<h3 class="sg-h"><button type="button" class="sg-bt" aria-expanded="true" aria-controls="sg-c0"><span class="sg-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><span class="sg-tx"><span class="sg-t">Emoções do dia a dia</span><span class="sg-d">Quando o que você sente começa a pesar na rotina.</span></span><span class="sg-n">3 situações</span><span class="sg-mais" aria-hidden="true"></span></button></h3>
+<div class="sg-corpo" id="sg-c0"><div><ul class="sit-lista"><li class="sit-item"><h4 class="ft">Ansiedade e inseguranças</h4><p class="fx">Deitar e não conseguir desligar a cabeça, repassando tudo o que pode dar errado amanhã.</p></li><li class="sit-item"><h4 class="ft">Estresse e sobrecarga emocional</h4><p class="fx">Dar conta de tudo e de todos, menos de si, e sentir que qualquer coisa a mais vai transbordar.</p></li><li class="sit-item"><h4 class="ft">Cansaço e desânimo</h4><p class="fx">Acordar cansado, mesmo depois de dormir, e perder a vontade de fazer o que antes dava prazer.</p></li></ul></div></div>
 </div>
+<div class="sit-grupo ac">
+<h3 class="sg-h"><button type="button" class="sg-bt" aria-expanded="false" aria-controls="sg-c1"><span class="sg-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="3"/><circle cx="15.5" cy="8" r="3"/><path d="M3 20c.6-3.6 2.8-5.5 5.5-5.5S13.4 16.4 14 20"/><path d="M14.6 14.7c.3-.1.6-.2.9-.2 2.7 0 4.9 1.9 5.5 5.5"/></svg></span><span class="sg-tx"><span class="sg-t">Relações e limites</span><span class="sg-d">Quando a convivência com os outros vira fonte de conflito.</span></span><span class="sg-n">3 situações</span><span class="sg-mais" aria-hidden="true"></span></button></h3>
+<div class="sg-corpo" id="sg-c1" inert aria-hidden="true"><div><ul class="sit-lista"><li class="sit-item"><h4 class="ft">Relacionamentos afetivos e familiares</h4><p class="fx">Discutir sempre pelos mesmos motivos, com as mesmas palavras, sem nunca chegar a um acordo.</p></li><li class="sit-item"><h4 class="ft">Conflitos no trabalho ou na escola</h4><p class="fx">Começar a sentir o peso da segunda-feira ainda no domingo à tarde.</p></li><li class="sit-item"><h4 class="ft">Dificuldade de estabelecer limites</h4><p class="fx">Dizer sim quando queria dizer não, e se sentir mal depois.</p></li></ul></div></div>
 </div>
-<ul class="sit-lista">
-<li class="sit-item">
-<div><h5 class="ft">Ansiedade e inseguranças</h5>
-<p class="fx">Deitar e não conseguir desligar a cabeça, repassando tudo o que pode dar errado amanhã.</p></div>
-</li>
-<li class="sit-item">
-<div><h5 class="ft">Estresse e sobrecarga emocional</h5>
-<p class="fx">Dar conta de tudo e de todos, menos de si, e sentir que qualquer coisa a mais vai transbordar.</p></div>
-</li>
-<li class="sit-item">
-<div><h5 class="ft">Cansaço e desânimo</h5>
-<p class="fx">Acordar cansado, mesmo depois de dormir, e perder a vontade de fazer o que antes dava prazer.</p></div>
-</li>
-</ul>
+<div class="sit-grupo ac">
+<h3 class="sg-h"><button type="button" class="sg-bt" aria-expanded="false" aria-controls="sg-c2"><span class="sg-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 11c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3-2.5-5.5-6-5.5 0 3.5 2.5 5.5 6 5.5z"/></svg></span><span class="sg-tx"><span class="sg-t">Momentos difíceis</span><span class="sg-d">Quando a vida muda de direção ou algo se perde.</span></span><span class="sg-n">3 situações</span><span class="sg-mais" aria-hidden="true"></span></button></h3>
+<div class="sg-corpo" id="sg-c2" inert aria-hidden="true"><div><ul class="sit-lista"><li class="sit-item"><h4 class="ft">Luto, perdas e mudanças</h4><p class="fx">Perceber que a vida seguiu para todo mundo, mas para você parece ter parado.</p></li><li class="sit-item"><h4 class="ft">Transições e decisões importantes</h4><p class="fx">Estar diante de uma escolha importante e não conseguir sair do lugar.</p></li><li class="sit-item"><h4 class="ft">Culpa, medo, tristeza ou solidão</h4><p class="fx">Estar rodeado de pessoas e, ainda assim, sentir solidão.</p></li></ul></div></div>
 </div>
-<div class="sit-grupo">
-<div class="sg-cab">
-<span class="sg-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="3"/><circle cx="15.5" cy="8" r="3"/><path d="M3 20c.6-3.6 2.8-5.5 5.5-5.5S13.4 16.4 14 20"/><path d="M14.6 14.7c.3-.1.6-.2.9-.2 2.7 0 4.9 1.9 5.5 5.5"/></svg></span>
-<div>
-<h4 class="sg-t">Relações e limites</h4>
-<span class="sg-linha" aria-hidden="true"></span>
-<p class="sg-d">Quando a convivência com os outros vira fonte de conflito.</p>
-</div>
-</div>
-<ul class="sit-lista">
-<li class="sit-item">
-<div><h5 class="ft">Relacionamentos afetivos e familiares</h5>
-<p class="fx">Discutir sempre pelos mesmos motivos, com as mesmas palavras, sem nunca chegar a um acordo.</p></div>
-</li>
-<li class="sit-item">
-<div><h5 class="ft">Conflitos no trabalho ou na escola</h5>
-<p class="fx">Começar a sentir o peso da segunda-feira ainda no domingo à tarde.</p></div>
-</li>
-<li class="sit-item">
-<div><h5 class="ft">Dificuldade de estabelecer limites</h5>
-<p class="fx">Dizer sim quando queria dizer não, e se sentir mal depois.</p></div>
-</li>
-</ul>
-</div>
-<div class="sit-grupo">
-<div class="sg-cab">
-<span class="sg-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 11c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3-2.5-5.5-6-5.5 0 3.5 2.5 5.5 6 5.5z"/></svg></span>
-<div>
-<h4 class="sg-t">Momentos difíceis</h4>
-<span class="sg-linha" aria-hidden="true"></span>
-<p class="sg-d">Quando a vida muda de direção ou algo se perde.</p>
-</div>
-</div>
-<ul class="sit-lista">
-<li class="sit-item">
-<div><h5 class="ft">Luto, perdas e mudanças</h5>
-<p class="fx">Perceber que a vida seguiu para todo mundo, mas para você parece ter parado.</p></div>
-</li>
-<li class="sit-item">
-<div><h5 class="ft">Transições e decisões importantes</h5>
-<p class="fx">Estar diante de uma escolha importante e não conseguir sair do lugar.</p></div>
-</li>
-<li class="sit-item">
-<div><h5 class="ft">Culpa, medo, tristeza ou solidão</h5>
-<p class="fx">Estar rodeado de pessoas e, ainda assim, sentir solidão.</p></div>
-</li>
-</ul>
-</div>
-<div class="sit-grupo">
-<div class="sg-cab">
-<span class="sg-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span>
-<div>
-<h4 class="sg-t">Você e sua história</h4>
-<span class="sg-linha" aria-hidden="true"></span>
-<p class="sg-d">Quando o desejo é se conhecer melhor.</p>
-</div>
-</div>
-<ul class="sit-lista">
-<li class="sit-item">
-<div><h5 class="ft">Autoconhecimento e autoestima</h5>
-<p class="fx">Comparar-se o tempo todo e sentir que nunca é o suficiente.</p></div>
-</li>
-<li class="sit-item">
-<div><h5 class="ft">Padrões que se repetem</h5>
-<p class="fx">Mudar de emprego ou de relação e perceber que a história se repete.</p></div>
-</li>
-<li class="sit-item">
-<div><h5 class="ft">Compreender a própria história</h5>
-<p class="fx">Querer entender por que você reage do jeito que reage.</p></div>
-</li>
-</ul>
+<div class="sit-grupo ac">
+<h3 class="sg-h"><button type="button" class="sg-bt" aria-expanded="false" aria-controls="sg-c3"><span class="sg-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span><span class="sg-tx"><span class="sg-t">Você e sua história</span><span class="sg-d">Quando o desejo é se conhecer melhor.</span></span><span class="sg-n">3 situações</span><span class="sg-mais" aria-hidden="true"></span></button></h3>
+<div class="sg-corpo" id="sg-c3" inert aria-hidden="true"><div><ul class="sit-lista"><li class="sit-item"><h4 class="ft">Autoconhecimento e autoestima</h4><p class="fx">Comparar-se o tempo todo e sentir que nunca é o suficiente.</p></li><li class="sit-item"><h4 class="ft">Padrões que se repetem</h4><p class="fx">Mudar de emprego ou de relação e perceber que a história se repete.</p></li><li class="sit-item"><h4 class="ft">Compreender a própria história</h4><p class="fx">Querer entender por que você reage do jeito que reage.</p></li></ul></div></div>
 </div>
 </div>
 <div class="sp-faixa">
@@ -606,12 +563,13 @@ body,body>div{background:#FFFFFF !important}
 <div class="ab-grid">
 <div class="ab-a">
 <h2 style="margin: 0 0 20px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(32px, 3.4vw, 44px); line-height: 1.1; color: #2A2C1E">Minha abordagem: psicanálise clínica</h2>
-<p style="margin: 0 0 22px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 23px; line-height: 1.45; color: #5B6339">Atendimento individual, presencial e on-line, em que a sua fala conduz o caminho.</p>
+<p style="margin: 0 0 22px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 23px; line-height: 1.45; color: #5B6339">Nem sempre aquilo que nos faz sofrer está claro para nós.</p>
 </div>
 <div class="ab-b">
-<p style="margin: 0 0 14px; color: #4E5042">Abordagens como a terapia cognitivo-comportamental costumam trabalhar com técnicas, exercícios e metas definidas para mudar pensamentos e comportamentos. A psicanálise segue outro caminho: você fala livremente, e é a partir dessa fala que compreendemos o que se repete, o que dói e aquilo que nem sempre é percebido de imediato.</p>
-<p style="margin: 0 0 14px; color: #4E5042">A orientação psicanalítica considera a singularidade de cada pessoa e a importância de sua história, experiências, relações e processos subjetivos.</p>
-<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1.4; color: #5B6339">Não existe um roteiro único para todos. Meu trabalho busca oferecer um espaço de escuta respeitosa, sem julgamentos e atento à singularidade de quem procura atendimento.</p>
+<p style="margin: 0 0 14px; color: #4E5042">Às vezes, uma angústia parece não ter explicação. Situações se repetem, relacionamentos seguem os mesmos padrões e certos sentimentos continuam ali, mesmo quando tentamos mudar.</p>
+<p style="margin: 0 0 14px; color: #4E5042">A psicanálise entende que uma parte do que pensamos, sentimos e desejamos, e do jeito como nos relacionamos, vem de algo que não percebemos de forma consciente.</p>
+<p style="margin: 0 0 14px; color: #4E5042">Por isso, o trabalho não fica só no que aparece. A partir da sua fala, buscamos compreender os sentidos que podem estar por trás dessas experiências.</p>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1.4; color: #5B6339">É um convite à reflexão, ao autoconhecimento e a dar espaço para questões que ainda não puderam ser escutadas.</p>
 </div>
 </div>
 </section>
@@ -893,6 +851,24 @@ body,body>div{background:#FFFFFF !important}
   cp.addEventListener('click',function(){
     var ok=function(){cp.textContent='Copiado';setTimeout(function(){cp.textContent='Copiar número';},2000);};
     if(navigator.clipboard){navigator.clipboard.writeText('80396').then(ok,function(){});}
+  });
+})();
+</script>
+<script>
+(function(){
+  // Situações: um grupo aberto por vez; os itens descem um a um com leve giro.
+  var gs=[].slice.call(document.querySelectorAll('.sit-grupo.ac'));
+  function abre(g,on){
+    var bt=g.querySelector('.sg-bt'),c=g.querySelector('.sg-corpo');
+    g.classList.toggle('aberto',on);bt.setAttribute('aria-expanded',on);
+    if(on){c.removeAttribute('inert');c.removeAttribute('aria-hidden');}else{c.setAttribute('inert','');c.setAttribute('aria-hidden','true');}
+  }
+  gs.forEach(function(g){
+    g.querySelector('.sg-bt').addEventListener('click',function(){
+      var on=!g.classList.contains('aberto');
+      gs.forEach(function(o){if(o!==g) abre(o,false);});
+      abre(g,on);
+    });
   });
 })();
 </script>

@@ -19,7 +19,7 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 1. Paleta Oliva (aprovada em 05/12/2026, substitui a Sálvia e a Argila do mesmo dia). Oliva #5B6339 (botões, ícones, links; branco sobre ele tem contraste de cerca de 6:1), escura #40452A (rodapé), média #7C8455, clara #A3A983. Blocos grandes: faixa da citação #626A3E e agendamento #555C35 a #3D4227. Neutros marfim levemente oliva: fundos #F8F8F2, #F0F0E6 e #F4F4EA a #E7E8D6 (topo); linhas #E5E5D8; títulos #2A2C1E; texto #4E5042. Troca de cores sempre pelo mapa de cores do script de paleta, nunca à mão cor por cor.
 2. Acento quente em argila suave, só em doses pequenas: o itálico do título ("escutar", #9A6448) e as linhas finas (#C29374). Logo do cabeçalho: `kharen-logo-cabecalho-oliva.svg` (original). Ilustração do "Como funciona": `kharen-ilustracao-mesa-oliva.svg` (neutros ajustados à paleta). As versões em sálvia continuam na pasta, sem uso.
 3. Topo com profundidade: três pilares (foto do topo, foto do Sobre e coluna oliva com o símbolo) em perspectiva, selos de vidro ("Escuta acolhedora", "Psicanálise clínica", "On-line e presencial") e sombra no chão. A cena gira no máximo cerca de 7 graus seguindo o mouse, só em computador; no celular fica parada.
-4. Valores com título à esquerda e ícones em bloco com relevo; Sobre com duas fotos sobrepostas e o texto em etapas 01, 02 e 03; cartões com sombra em camadas.
+4. Situações em acordeão: um grupo aberto por vez, itens descem com leve giro. Valores com título à esquerda e ícones em bloco com relevo; Sobre com duas fotos sobrepostas e o texto em etapas 01, 02 e 03; cartões com sombra em camadas.
 5. A frase "A Enfermagem me ensinou a cuidar..." tem faixa própria em oliva, com letras claras: é o elemento autoral do site. O bloco de agendamento é o outro bloco escuro.
 6. Movimento: selos flutuando devagar, entrada das seções com leve inclinação, giro da cena do topo. Tudo desliga com "reduzir movimento".
 7. Fotos: a foto do Sobre aparece também no topo, provisoriamente. Com fotos novas do consultório, cada lugar recebe uma foto diferente.
@@ -41,7 +41,7 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 ## Regras de texto
 
 1. Termo principal: "terapia". Nunca "psicoterapia" nem "telemedicina".
-2. "Análise" não aparece mais como sinônimo (o parágrafo saiu em 05/12/2026). A seção Abordagem se chama "Minha abordagem: psicanálise clínica" e compara, sem desmerecer, com a terapia cognitivo-comportamental.
+2. "Análise" não aparece mais como sinônimo (o parágrafo saiu em 05/12/2026). A seção Abordagem se chama "Minha abordagem: psicanálise clínica" e explica, em linguagem simples, a ideia de que parte do sofrimento vem do que não percebemos conscientemente (texto base enviado em 05/12/2026). Sem comparar com outras abordagens.
 3. Tratamento por "você". Evitar "te" e marcadores como "(a)".
 4. Sem promessa de cura, prazo ou resultado. Sem depoimentos. Sem preço ou desconto.
 5. "Especialista" e "psicanalista" não são usados no site enquanto não houver título ou formação que os sustente. Os arquivos `kharen-logo-horizontal-*` e `kharen-logo-vertical-oliva` ainda trazem "Psicanalista" desenhado no logo: não usar no site.
