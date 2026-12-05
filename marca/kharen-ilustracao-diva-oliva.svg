@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Ilustração de um consultório: divã, poltrona, planta e um quadro com um iceberg na parede">
+<title>Divã, poltrona e um quadro com um iceberg</title>
+<defs><clipPath id="q"><rect x="156" y="40" width="108" height="76" rx="3"/></clipPath></defs>
+<rect width="420" height="300" fill="#F0F0E6"/>
+<rect y="206" width="420" height="94" fill="#E7E8D6"/>
+<path d="M0 206H420" stroke="#DCDCC6" stroke-width="3"/>
+<!-- quadro: a parte visível e a parte submersa -->
+<rect x="150" y="34" width="120" height="88" rx="6" fill="#F8F8F2" stroke="#DCDCC6" stroke-width="3"/>
+<g clip-path="url(#q)">
+<rect x="156" y="78" width="108" height="38" fill="#E2E3CF"/>
+<path d="M198 78l9-14 6 4 10-16 15 26z" fill="#FFFFFF" stroke="#7C8455" stroke-width="2" stroke-linejoin="round"/>
+<path d="M200 78l-12 14 6 14 20 8 22-6 12-16-10-14z" fill="#F0F0E6" stroke="#A3A983" stroke-width="2" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M156 78h108" stroke="#7C8455" stroke-width="2"/>
+<path d="M168 72c4-3 8-3 12 0M246 70c4-3 8-3 12 0" stroke="#A3A983" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</g>
+<!-- tapete -->
+<ellipse cx="200" cy="262" rx="170" ry="20" fill="#E2E3CF"/>
+<!-- divã -->
+<path d="M52 196c-4-34 4-58 22-62 14-3 22 8 24 22l4 24h132c14 0 22 8 22 18v8c0 8-6 12-14 12H66c-8 0-12-6-14-22z" fill="#7C8455"/>
+<rect x="58" y="214" width="196" height="8" rx="4" fill="#5B6339"/>
+<path d="M98 180h136" stroke="#5B6339" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+<rect x="64" y="222" width="7" height="22" rx="2" fill="#2A2C1E"/>
+<rect x="238" y="222" width="7" height="22" rx="2" fill="#2A2C1E"/>
+<!-- almofada -->
+<rect x="66" y="146" width="40" height="26" rx="12" transform="rotate(-24 86 159)" fill="#C29374"/>
+<!-- poltrona de quem escuta -->
+<path d="M300 150c0-14 10-22 26-22h20c16 0 26 8 26 22v52h-72z" fill="#5B6339"/>
+<rect x="288" y="178" width="22" height="46" rx="10" fill="#626A3E"/>
+<rect x="362" y="178" width="22" height="46" rx="10" fill="#626A3E"/>
+<rect x="306" y="194" width="60" height="26" rx="8" fill="#7C8455"/>
+<rect x="296" y="222" width="6" height="22" rx="2" fill="#2A2C1E"/>
+<rect x="370" y="222" width="6" height="22" rx="2" fill="#2A2C1E"/>
+<!-- planta -->
+<path d="M28 206h28l-4 34H32z" fill="#F8F8F2" stroke="#DCDCC6" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M42 206V168" stroke="#5B6339" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="34" cy="180" rx="10" ry="4.5" transform="rotate(30 34 180)" fill="#A3A983"/>
+<ellipse cx="51" cy="176" rx="10" ry="4.5" transform="rotate(-35 51 176)" fill="#5B6339"/>
+<ellipse cx="36" cy="194" rx="9" ry="4" transform="rotate(-25 36 194)" fill="#5B6339"/>
+<ellipse cx="49" cy="191" rx="9" ry="4" transform="rotate(25 49 191)" fill="#A3A983"/>
+<ellipse cx="42" cy="165" rx="4.5" ry="9" fill="#7C8455"/>
+</svg>
