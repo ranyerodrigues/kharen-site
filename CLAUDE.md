@@ -7,12 +7,12 @@ Este repositório é a fonte única do código do site. As decisões do projeto 
 
 1. `index.html`: página única. Estilos e textos ficam no próprio arquivo.
 2. `politica-de-privacidade.html`, `politica-de-cookies.html`, `termos-de-uso.html`, `404.html` (página de erro do Cloudflare, caminhos absolutos).
+3. `fontes/`: Cormorant Garamond (títulos), Jost (texto), Allura (cursiva). Sem fontes externas.
+4. `marca/`: logos, símbolo, ícone, ilustrações, fotos (`kharen-foto-topo.jpg` no topo, camisa branca e caderno; `kharen-foto-sobre.jpg` em Sobre mim, blazer escuro e modelo de cérebro) e `kharen-compartilhamento-v2.jpg` (prévia de link, 1200x630, com a foto do topo).
 5. `_headers` (cabeçalhos de segurança e cache do Cloudflare Pages; inclui `X-Robots-Tag: noindex` da fase de testes) e `robots.txt` (bloqueia tudo na fase de testes). No lançamento, retirar os dois bloqueios.
 6. Publicação: só os arquivos do site vão para o Cloudflare (nunca `.git`, `.claude/`, `.mcp.json` nem `CLAUDE.md`).
 7. `.claude/skills/` (copiadas em 05/12/2026): skills de design e animação de Emil Kowalski (github.com/emilkowalski/skills, MIT); `impeccable` (github.com/pbakaus/impeccable, Apache 2.0; o motor de verificação é baixado do GitHub no primeiro uso e o gancho automático fica desligado); `design-taste-frontend` (github.com/Leonxlnx/taste-skill, MIT, sem a pasta `assets` de 38 MB com fotos e renders de banco, que não servem aqui); `frontend-design` e `webapp-testing` (github.com/anthropics/skills). Valem as regras deste arquivo quando houver conflito: movimento calmo, sem bibliotecas externas, fotos reais da Kharen (nunca fotos de banco), textos aprovados por ela e respeito a "reduzir movimento" (público ansioso).
 8. `.mcp.json`: servidor MCP do Playwright (navegador sem janela, usa o Chromium já instalado em /opt/pw-browsers). Ele não abre arquivos locais (`file:`); use um endereço publicado ou um servidor local.
-3. `fontes/`: Cormorant Garamond (títulos), Jost (texto), Allura (cursiva). Sem fontes externas.
-4. `marca/`: logos, símbolo, ícone, ilustrações, fotos (`kharen-foto-topo.jpg` no topo, camisa branca e caderno; `kharen-foto-sobre.jpg` em Sobre mim, blazer escuro e modelo de cérebro) e `kharen-compartilhamento-v2.jpg` (prévia de link, 1200x630, com a foto do topo).
 
 ## Identidade
 
