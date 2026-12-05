@@ -1,20 +1,20 @@
 # Site da Kharen Henriques de Oliveira, psicóloga
 
-Site estático (HTML puro, sem build). Em migração (05/12/2026) do GitHub Pages (https://ranyerodrigues.github.io/kharen-site/) para o Cloudflare Pages, que passa a ser a hospedagem oficial, inclusive dos testes. O GitHub fica só como cópia do código (recomendado: repositório privado).
+Site estático (HTML puro, sem build), publicado pelo GitHub Pages em https://ranyerodrigues.github.io/kharen-site/ (decisão de 05/12/2026: manter no GitHub; a migração para o Cloudflare Pages foi suspensa). O repositório é público, porque o GitHub Pages gratuito exige isso.
 Este repositório é a fonte única do código do site. As decisões do projeto ficam no vault do Obsidian (notas 00 a 13); aqui vai só o que afeta o site.
 
 ## Arquivos
 
 1. `index.html`: página única. Estilos e textos ficam no próprio arquivo.
-2. `politica-de-privacidade.html`, `politica-de-cookies.html`, `termos-de-uso.html`, `404.html` (página de erro do Cloudflare, caminhos absolutos).
+2. `politica-de-privacidade.html`, `politica-de-cookies.html`, `termos-de-uso.html`, `404.html` (página de erro; caminhos começam com `/kharen-site/` por causa do endereço do GitHub Pages e mudam quando houver domínio próprio).
 3. `fontes/`: Cormorant Garamond (títulos), Jost (texto), Allura (cursiva). Sem fontes externas.
 4. `marca/`: logos, símbolo, ícone, ilustrações, fotos (`kharen-foto-topo.jpg` no topo, camisa branca e caderno; `kharen-foto-sobre.jpg` em Sobre mim, blazer escuro e modelo de cérebro) e `kharen-compartilhamento-v2.jpg` (prévia de link, 1200x630, com a foto do topo).
-5. `_headers` (cabeçalhos de segurança e cache do Cloudflare Pages; inclui `X-Robots-Tag: noindex` da fase de testes) e `robots.txt` (bloqueia tudo na fase de testes). No lançamento, retirar os dois bloqueios.
-6. Publicação: só os arquivos do site vão para o Cloudflare (nunca `.git`, `.claude/`, `.mcp.json` nem `CLAUDE.md`).
+5. `_headers` e `robots.txt`: preparados para o Cloudflare Pages, sem efeito no GitHub Pages (que ignora `_headers` e só lê `robots.txt` na raiz do domínio). Ficam para uma eventual migração ou domínio próprio. Enquanto isso, o bloqueio ao Google vem do `noindex` nas páginas.
+6. Publicação: tudo o que entra no repositório fica público no GitHub Pages, inclusive `.claude/`, `.mcp.json` e este arquivo. Nada sensível entra aqui.
 7. `.claude/skills/` (copiadas em 05/12/2026): skills de design e animação de Emil Kowalski (github.com/emilkowalski/skills, MIT); `impeccable` (github.com/pbakaus/impeccable, Apache 2.0; o motor de verificação é baixado do GitHub no primeiro uso e o gancho automático fica desligado); `design-taste-frontend` (github.com/Leonxlnx/taste-skill, MIT, sem a pasta `assets` de 38 MB com fotos e renders de banco, que não servem aqui); `frontend-design` e `webapp-testing` (github.com/anthropics/skills). Valem as regras deste arquivo quando houver conflito: movimento calmo, sem bibliotecas externas, fotos reais da Kharen (nunca fotos de banco), textos aprovados por ela e respeito a "reduzir movimento" (público ansioso).
 8. `.mcp.json`: servidor MCP do Playwright (navegador sem janela, usa o Chromium já instalado em /opt/pw-browsers). Ele não abre arquivos locais (`file:`); use um endereço publicado ou um servidor local.
 
-## Direção visual (05/12/2026, aprovada pelo Ranye; falta a Kharen)
+## Direção visual (aprovada em 05/12/2026)
 
 1. Menos enfeite: sem manchas de fundo, sem rótulos em maiúsculas acima dos títulos, sem ícones em círculo nos valores, nas situações e nos cartões de "Como funciona".
 2. Destaque em itálico marrom (#7A5C43) em uma palavra do título do topo ("escutar").
