@@ -366,6 +366,26 @@ document.addEventListener('DOMContentLoaded',function(){
 .tile{color:#4E6A57}
 body,body>div{background:#FFFFFF !important}
 </style>
+<style>
+/* Registro: cartão que vira para mostrar como conferir no CFP */
+.reg-card{display:block !important;padding:0 !important;background:none !important;border:0 !important;box-shadow:none !important;perspective:1200px}
+.reg-giro{display:grid;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.23,1,.32,1)}
+.reg-card.virado .reg-giro{transform:rotateY(180deg)}
+.reg-face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:20px 22px;border-radius:20px;background:#FFFFFF;box-shadow:var(--s1)}
+.reg-frente{display:flex;gap:16px;align-items:flex-start}
+.reg-verso{transform:rotateY(180deg);background:#F4F6F0}
+.reg-b{display:inline-flex;align-items:center;gap:8px;min-height:40px;margin-top:2px;padding:0 16px;border-radius:999px;border:1.5px solid #4E6A57;background:none;color:#4E6A57;font:500 14px/1 Jost,system-ui,sans-serif;cursor:pointer}
+.reg-b:hover{background:#4E6A57;color:#FFFFFF}
+.reg-passos{margin:6px 0 12px;padding:0 0 0 20px;font-size:14.5px;line-height:1.5;color:#4A544D}
+.reg-passos li{margin:0 0 8px}
+.reg-passos b{color:#26332B;font-weight:500}
+.reg-copia{margin-left:8px;padding:3px 10px;border-radius:999px;border:1px solid #C6D1C6;background:#FFFFFF;color:#4E6A57;font:500 12.5px/1.4 Jost,system-ui,sans-serif;cursor:pointer}
+.reg-volta{border-color:#C6D1C6;color:#4A544D}
+.reg-b:focus-visible,.reg-copia:focus-visible{outline:3px solid #8FA595;outline-offset:3px}
+.reg-rot:focus{outline:none}
+@media(prefers-reduced-motion:reduce){.reg-giro{transition:none}}
+@media(hover:hover) and (pointer:fine){.reg-card:hover{transform:none !important}}
+</style>
 </head>
 <body>
 <div style="font-family: Jost, system-ui, sans-serif; font-weight: 400; color: #2A332D; background: #F7F8F4; font-size: 17px; line-height: 1.7">
@@ -439,13 +459,25 @@ body,body>div{background:#FFFFFF !important}
 <h2 style="margin: 0 0 20px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(32px, 3.4vw, 44px); line-height: 1.1; color: #26332B">O cuidado sempre foi o meu caminho.</h2>
 <ol class="etapas"><li><span class="n">01</span><div><p class="et">Enfermagem</p><p>Minha história começou na Enfermagem. Foram mais de 10 anos entre hospitais e, depois, na Enfermagem do Trabalho, acompanhando pessoas em momentos delicados e o dia a dia de empresas e obras.</p></div></li><li><span class="n">02</span><div><p class="et">Psicologia</p><p>Nesse percurso, percebi que existem dores silenciosas, conflitos e sentimentos que nenhum exame mostra. Foi assim que a Psicologia entrou na minha história: sou formada pela Faculdade Pitágoras de Ipatinga, com pós-graduação em Psicanálise Clínica pela Facuminas.</p></div></li><li><span class="n">03</span><div><p class="et">Hoje</p><p>Hoje, uno minha experiência no cuidado à escuta psicológica, com o propósito de oferecer um espaço acolhedor, ético e respeitoso, onde cada pessoa possa ser ouvida em sua singularidade, com estudo contínuo e supervisão clínica.</p></div></li></ol>
 <div id="registro" class="reg-card">
+<div class="reg-giro">
+<div class="reg-face reg-frente">
 <span class="reg-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
 <div style="min-width: 0">
 <p class="reg-rot">REGISTRO PROFISSIONAL</p>
 <p class="reg-n">Kharen Henriques de Oliveira</p>
 <p class="reg-d">CRP-MG 04/80396 · Conselho Regional de Psicologia de Minas Gerais</p>
-<a class="reg-a" href="https://cadastro.cfp.org.br/" target="_blank" rel="noopener">Conferir no Cadastro Nacional do CFP<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-<p class="reg-aj">No site do CFP, busque pelo registro 80396, região CRP 04 (MG).</p>
+<button type="button" class="reg-b" id="reg-virar" aria-expanded="false" aria-controls="reg-verso"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg>Conferir o registro</button>
+</div>
+</div>
+<div class="reg-face reg-verso" id="reg-verso" aria-hidden="true" inert>
+<p class="reg-rot" id="reg-verso-t" tabindex="-1">COMO CONFERIR</p>
+<ol class="reg-passos">
+<li>Abra o <a class="reg-a" href="https://cadastro.cfp.org.br/" target="_blank" rel="noopener">Cadastro Nacional do CFP<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+<li>Busque pelo registro <b>80396</b> <button type="button" class="reg-copia" id="reg-copia">Copiar número</button></li>
+<li>Escolha a região <b>CRP 04 (MG)</b></li>
+</ol>
+<button type="button" class="reg-b reg-volta" id="reg-voltar">Voltar</button>
+</div>
 </div>
 </div>
 </div>
@@ -843,6 +875,25 @@ body,body>div{background:#FFFFFF !important}
     window.open(url, '_blank', 'noopener');
     var r = document.getElementById('wa-retorno');
     if(r){ r.innerHTML = 'Abrimos o WhatsApp com a sua mensagem. Não abriu? <a href="' + url + '" target="_blank" rel="noopener">Toque aqui</a>.'; r.hidden = false; }
+  });
+})();
+</script>
+<script>
+(function(){
+  // Cartão do registro: vira para mostrar como conferir no CFP. O lado escondido fica inerte para leitores de tela e teclado.
+  var c=document.getElementById('registro'),v=document.getElementById('reg-virar'),b=document.getElementById('reg-voltar'),
+      fr=c.querySelector('.reg-frente'),ve=document.getElementById('reg-verso'),cp=document.getElementById('reg-copia');
+  function virar(on){
+    c.classList.toggle('virado',on);
+    v.setAttribute('aria-expanded',on);
+    if(on){ve.removeAttribute('inert');ve.removeAttribute('aria-hidden');fr.setAttribute('inert','');fr.setAttribute('aria-hidden','true');document.getElementById('reg-verso-t').focus();}
+    else{fr.removeAttribute('inert');fr.removeAttribute('aria-hidden');ve.setAttribute('inert','');ve.setAttribute('aria-hidden','true');v.focus();}
+  }
+  v.addEventListener('click',function(){virar(true);});
+  b.addEventListener('click',function(){virar(false);});
+  cp.addEventListener('click',function(){
+    var ok=function(){cp.textContent='Copiado';setTimeout(function(){cp.textContent='Copiar número';},2000);};
+    if(navigator.clipboard){navigator.clipboard.writeText('80396').then(ok,function(){});}
   });
 })();
 </script>
