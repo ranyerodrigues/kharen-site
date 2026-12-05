@@ -559,8 +559,8 @@ body,body>div{background:#FFFFFF !important}
 <div class="reg-face reg-verso" id="reg-verso" aria-hidden="true" inert>
 <p class="reg-rot" id="reg-verso-t" tabindex="-1">COMO CONFERIR</p>
 <ol class="reg-passos">
-<li>Abra o <a class="reg-a" href="https://cadastro.cfp.org.br/" target="_blank" rel="noopener">Cadastro Nacional do CFP<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
-<li>Busque pelo registro <b>80396</b> <button type="button" class="reg-copia" id="reg-copia">Copiar número</button></li>
+<li><a class="reg-a" href="https://cadastro.cfp.org.br/" target="_blank" rel="noopener">Clique aqui para conferir o registro no CFP<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+<li>Busque pelo nome completo <b>Kharen Henriques de Oliveira</b> <button type="button" class="reg-copia" id="reg-copia">Copiar nome</button></li>
 <li>Escolha a região <b>CRP 04 (MG)</b></li>
 </ol>
 <button type="button" class="reg-b reg-volta" id="reg-voltar">Voltar</button>
@@ -867,8 +867,8 @@ body,body>div{background:#FFFFFF !important}
   v.addEventListener('click',function(){virar(true);});
   b.addEventListener('click',function(){virar(false);});
   cp.addEventListener('click',function(){
-    var ok=function(){cp.textContent='Copiado';setTimeout(function(){cp.textContent='Copiar número';},2000);};
-    if(navigator.clipboard){navigator.clipboard.writeText('80396').then(ok,function(){});}
+    var ok=function(){cp.textContent='Copiado';setTimeout(function(){cp.textContent='Copiar nome';},2000);};
+    if(navigator.clipboard){navigator.clipboard.writeText('Kharen Henriques de Oliveira').then(ok,function(){});}
   });
 })();
 </script>
