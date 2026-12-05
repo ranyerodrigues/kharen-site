@@ -42,10 +42,14 @@ summary::-webkit-details-marker{display:none}
 .ag-cta{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:380px;min-height:62px;padding:0 28px;border-radius:999px;background:#F0F0E6;color:#2A2C1E !important;font-size:18px;font-weight:500;text-decoration:none}
 .ag-cta:hover{background:#FFFFFF}
 .ag-cta:focus-visible,#form-agendar button:focus-visible{outline:3px solid #D4D6BE;outline-offset:3px}
-.ag-antes{margin:22px 0 0;padding:16px 18px;border-radius:16px;background:rgba(240,240,230,.07);border:1px solid rgba(240,240,230,.16)}
-.ag-antes-t{margin:0 0 8px;font-weight:500;color:#F0F0E6}
-.ag-antes ul{margin:0;padding:0 0 0 18px;color:#DCDCCB;font-size:15px;line-height:1.6}
-.ag-antes li+li{margin-top:6px}
+.ag-notas{margin:16px 0 0;padding:0;list-style:none;font-size:14px;line-height:1.5;color:#C3C4AC}
+.ag-notas li{position:relative;padding-left:16px}
+.ag-notas li+li{margin-top:4px}
+.ag-notas li::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:#A3A983}
+.ag-direto{display:flex;align-items:center;gap:12px;margin:18px 0 0;font-size:14px;color:#C3C4AC}
+.ag-direto a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(240,240,230,.10);border:1px solid rgba(240,240,230,.22);color:#F0F0E6;transition:background-color .25s}
+.ag-direto a:hover{background:rgba(240,240,230,.2)}
+.ag-direto a:focus-visible{outline:3px solid #D4D6BE;outline-offset:2px}
 .ag-alt-t{margin:4px 0 6px;font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.2;color:#FFFFFF}
 .ag-espera{margin:0 0 12px;padding:14px 16px;border-radius:12px;background:#F8F8F2;font-size:14px;color:#4E5042}
 @media(max-width:720px){#agenda-quadro{padding:18px 8px 8px !important;border-radius:20px !important}#agenda-quadro>div:first-child,#agenda-quadro>p{padding:0 8px}.ag-cta{max-width:none}}
@@ -118,7 +122,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid #A3A983;outline-offset:3
 .reg-ic{flex:0 0 auto;width:50px;height:50px;border-radius:50%;background:#A3A983;color:#FFFFFF;display:flex;align-items:center;justify-content:center}
 .reg-rot{margin:0 0 4px;font-size:12px;letter-spacing:.18em;color:#626453}
 .reg-n{margin:0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:22px;line-height:1.2;color:#2A2C1E}
-.reg-d{margin:2px 0 10px;font-size:14px;line-height:1.5;color:#4E5042}
+.reg-d{margin:2px 0 6px;font-size:14px;line-height:1.5;color:#4E5042}
+.reg-f{margin:0 0 12px;padding-top:6px;border-top:1px solid #E5E5D8;font-size:14px;line-height:1.5;color:#626453}
 .reg-a{display:inline;font-size:14px;font-weight:500;color:#5B6339}
 .reg-a svg{vertical-align:-2px;margin-left:5px}
 .reg-aj{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:#7E8070}
@@ -262,7 +267,7 @@ header{background:rgba(255,255,255,.82) !important;border-bottom:0 !important;ba
 .hero-in a[href="#agendar"]{box-shadow:0 10px 24px rgba(91,99,57,.28)}
 #inicio{background:linear-gradient(160deg,#F4F4EA 0%,#E7E8D6 100%) !important;border-radius:0 0 72px 72px;overflow:visible !important}
 .hero-in{padding:56px 24px 96px !important;gap:40px !important}
-.hero-in h1{font-size:clamp(42px,5.4vw,68px) !important}
+.hero-in h1{font-size:clamp(34px,4.2vw,54px) !important;text-wrap:balance}
 /* palco */
 .palco{position:relative;width:min(560px,100%);margin:0 auto;perspective:1400px;padding:30px 0}
 .cena{position:relative;height:500px;transform-style:preserve-3d;transform:rotateX(var(--rx,4deg)) rotateY(var(--ry,-10deg));transition:transform .9s cubic-bezier(.23,1,.32,1)}
@@ -499,7 +504,7 @@ body,body>div{background:#FFFFFF !important}
 <section id="abordagem" class="sec rv" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; text-align: left">
 <div class="ab-grid">
 <div class="ab-a">
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(32px, 3.4vw, 44px); line-height: 1.1; color: #2A2C1E">Minha abordagem clínica: Psicanálise Clínica</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(32px, 3.4vw, 44px); line-height: 1.1; color: #2A2C1E">Minha abordagem: Psicanálise Clínica</h2>
 <figure class="ab-fig">
 <img src="marca/kharen-ilustracao-iceberg-oliva.svg" alt="Ilustração de um iceberg: uma pequena ponta acima da água e uma parte muito maior abaixo" width="420" height="300">
 <figcaption>Como um iceberg: o que aparece é só uma parte.</figcaption>
@@ -531,6 +536,7 @@ body,body>div{background:#FFFFFF !important}
 <p class="reg-rot">REGISTRO PROFISSIONAL</p>
 <p class="reg-n">Kharen Henriques de Oliveira</p>
 <p class="reg-d">CRP-MG 04/80396 · Conselho Regional de Psicologia de Minas Gerais</p>
+<p class="reg-f">Graduada em Psicologia pela Faculdade Pitágoras de Ipatinga. Pós-graduada em Psicanálise Clínica pela Facuminas.</p>
 <button type="button" class="reg-b" id="reg-virar" aria-expanded="false" aria-controls="reg-verso"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg>Conferir o registro</button>
 </div>
 </div>
@@ -672,23 +678,20 @@ body,body>div{background:#FFFFFF !important}
 <img src="marca/kharen-simbolo-claro.svg" alt="" aria-hidden="true" style="display: block; width: auto; height: 84px; margin: 0 0 14px -6px">
 <h2 style="margin: 0 0 16px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.1; color: #FFFFFF">Vamos conversar?</h2>
 <p class="script" style="margin: -6px 0 18px; font-size: 32px; line-height: 1.1; color: #D4D6BE">Estou aqui para ouvir você.</p>
-<p id="ag-intro" style="margin: 0 0 24px; color: #DCDCCB">Escolha um horário livre na agenda on-line e marque direto.</p>
+<p id="ag-intro" style="margin: 0 0 24px; color: #DCDCCB">Escolha um horário livre e marque direto.</p>
 <div id="agenda-online" hidden style="margin: 0 0 22px">
 <a id="agenda-link" class="ag-cta" href="#agendar" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Ver horários e agendar</a>
-<p style="margin: 10px 0 0; font-size: 14px; color: #C3C4AC">A agenda abre aqui mesmo. Sessões de 45 minutos.</p>
-<div class="ag-antes">
-<p class="ag-antes-t">Antes de marcar</p>
-<ul>
-<li>Depois que você escolhe o horário, eu confirmo o agendamento e informo o valor e se o atendimento será on-line ou presencial.</li>
-<li>Para adolescentes, quem agenda é o responsável legal.</li>
+<ul class="ag-notas">
+<li>Sessões de 45 minutos.</li>
+<li>Eu confirmo o horário e informo o valor e a modalidade.</li>
+<li>Adolescentes: quem agenda é o responsável legal.</li>
 </ul>
-</div>
 </div>
 <p style="display: flex; align-items: center; gap: 10px; margin: 0; font-size: 14px; color: #C3C4AC"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4D6BE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Nada fica guardado neste site.</p>
 </div>
 <div class="ag-alt" style="flex: 1.3 1 420px; min-width: 0">
 <p class="ag-alt-t">Prefere conversar antes?</p>
-<p style="margin: 0 0 16px; color: #DCDCCB">Preencha e o WhatsApp abre com a sua mensagem pronta. Eu respondo com os horários disponíveis.</p>
+<p style="margin: 0 0 16px; color: #DCDCCB">Preencha e a mensagem abre pronta no WhatsApp.</p>
 <form id="form-agendar" style="padding: 32px; border-radius: 22px; background: #F8F8F2; color: #2C2E22; display: flex; flex-direction: column; gap: 24px">
 <div>
 <label for="f-nome" style="display: block; margin: 0 0 8px; font-weight: 500; color: #2A2C1E">Seu nome ou apelido</label>
@@ -710,12 +713,12 @@ body,body>div{background:#FFFFFF !important}
 </div>
 </fieldset>
 </div>
-<label style="display: flex; align-items: flex-start; gap: 10px; font-size: 15px; color: #4E5042; cursor: pointer"><input type="checkbox" name="consentimento" required style="margin-top: 5px; accent-color: #5B6339"><span>Li a <a href="politica-de-privacidade.html">Política de Privacidade</a> e autorizo o uso destas informações apenas para responder ao meu contato.</span></label>
+<label style="display: flex; align-items: flex-start; gap: 10px; font-size: 15px; color: #4E5042; cursor: pointer"><input type="checkbox" name="consentimento" required style="margin-top: 5px; accent-color: #5B6339"><span>Li a <a href="politica-de-privacidade.html">Política de Privacidade</a> e autorizo o uso destes dados só para responder ao meu contato.</span></label>
 <button type="submit" style="align-self: flex-start; min-height: 50px; padding: 0 26px; border-radius: 999px; border: 1.5px solid #5B6339; background: transparent; color: #2A2C1E; font: inherit; font-weight: 500; letter-spacing: 0.04em; cursor: pointer">Enviar pelo WhatsApp</button>
 <p id="aviso-numero" hidden style="margin: 0; font-size: 14px; color: #7E4F3C">Prévia: o número do WhatsApp ainda não foi configurado.</p>
 <p id="wa-retorno" role="status" aria-live="polite" hidden style="margin: 0; font-size: 15px; color: #2A2C1E"></p>
 </form>
-<p style="margin: 18px 0 0; font-size: 14px; line-height: 1.7; color: #C3C4AC">Ou fale direto: <a href="https://wa.me/5531988961256" target="_blank" rel="noopener" style="color: #F0F0E6">WhatsApp (31) 98896-1256</a> · <a href="mailto:kharenoliveirapsi@gmail.com" style="color: #F0F0E6">kharenoliveirapsi@gmail.com</a></p>
+<p class="ag-direto">Ou fale direto:<a href="https://wa.me/5531988961256" target="_blank" rel="noopener" aria-label="WhatsApp (31) 98896-1256" title="WhatsApp (31) 98896-1256"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.6-2-1.1-1 .9a5 5 0 0 1-2.7-2.7l.9-1-1.1-2z"/></svg></a><a href="mailto:kharenoliveirapsi@gmail.com" aria-label="E-mail kharenoliveirapsi@gmail.com" title="kharenoliveirapsi@gmail.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg></a></p>
 </div>
 </div>
 <div id="agenda-quadro" hidden style="margin-top: 24px; padding: 24px 20px 12px; border-radius: 28px; background: #FFFFFF; border: 1px solid #E5E5D8; scroll-margin-top: 90px">
@@ -813,7 +816,7 @@ body,body>div{background:#FFFFFF !important}
         link.focus();
       });
     }
-    document.getElementById('ag-intro').textContent = 'Escolha um horário livre na agenda on-line e marque direto.';
+    document.getElementById('ag-intro').textContent = 'Escolha um horário livre e marque direto.';
   }
   // Esconde o cabeçalho da página do Google (nome, foto, título e duração), que fica acima do calendário.
   // As alturas foram medidas em 04/12/2026 com a conta de teste. Ao trocar para a conta da Kharen,
