@@ -164,6 +164,29 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8A8A5C;outline-offset:3
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .js .rv.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+/* Movimento calmo: tudo desligado com "reduzir movimento" */
+@media(prefers-reduced-motion:no-preference){
+ @keyframes respira{from{transform:scale(1) rotate(0)}to{transform:scale(1.05) rotate(-2deg)}}
+ @keyframes balanca{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+ @keyframes sobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+ .hf-forma{animation:respira 7s ease-in-out infinite alternate;transform-origin:40% 60%}
+ .hf-ramo{animation:balanca 6s ease-in-out infinite alternate;transform-origin:50% 100%}
+ .hf-img{transition:transform .6s cubic-bezier(.2,.7,.2,1),box-shadow .6s ease;will-change:transform}
+ .js .hero-in>div:first-child>*{animation:sobe .9s cubic-bezier(.2,.7,.2,1) both}
+ .js .hero-in>div:first-child>:nth-child(2){animation-delay:.12s}
+ .js .hero-in>div:first-child>:nth-child(3){animation-delay:.24s}
+ .js .hero-in>div:first-child>:nth-child(4){animation-delay:.36s}
+ .js .hero-in>div:first-child>:nth-child(n+5){animation-delay:.48s}
+ .js .hero-ill{animation:sobe 1.1s .2s cubic-bezier(.2,.7,.2,1) both}
+ .sit-item{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+ .sobre-img{transition:transform .6s ease,box-shadow .6s ease}
+ @media(hover:hover){
+  .sit-item:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(122,92,67,.12);border-color:#D9C7AE}
+  .sobre-img:hover{transform:translate(4px,-4px)}
+ }
+}
+.sobre-img{box-shadow:-22px 22px 0 #4A4A28}
+@media(max-width:720px){.sobre-img{box-shadow:-12px 12px 0 #4A4A28}}
 </style>
 <script>
 (function(){
@@ -176,6 +199,34 @@ a:focus-visible,summary:focus-visible{outline:3px solid #8A8A5C;outline-offset:3
     document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
     var menu = document.querySelector('.nav-m');
     if(menu){ menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ menu.open = false; }); }); }
+    if(!window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Paralaxe suave das formas decorativas (usa "translate" para não apagar rotações já definidas)
+    var px = [].slice.call(document.querySelectorAll('.blob, .sp-folha')).map(function(el){
+      return {el: el, f: el.classList.contains('blob-folha') ? -0.12 : el.classList.contains('sp-folha') ? -0.06 : 0.08};
+    });
+    var pend = false;
+    function mover(){
+      pend = false;
+      var vh = innerHeight;
+      px.forEach(function(p){
+        var r = p.el.parentNode.getBoundingClientRect();
+        if(r.bottom < -200 || r.top > vh + 200) return;
+        p.el.style.translate = '0 ' + Math.round((r.top + r.height / 2 - vh / 2) * p.f) + 'px';
+      });
+    }
+    addEventListener('scroll', function(){ if(!pend){ pend = true; requestAnimationFrame(mover); } }, {passive: true});
+    mover();
+    // Leve inclinação 3D da foto ao mover o mouse (só em computador)
+    var wrap = document.querySelector('.hf-wrap'), img = wrap && wrap.querySelector('.hf-img');
+    if(img && matchMedia('(hover: hover) and (pointer: fine)').matches){
+      wrap.addEventListener('pointermove', function(e){
+        var r = wrap.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        img.style.transform = 'perspective(900px) rotateY(' + (x * 8).toFixed(2) + 'deg) rotateX(' + (-y * 8).toFixed(2) + 'deg)';
+        img.style.boxShadow = (-x * 24).toFixed(0) + 'px ' + (24 - y * 16).toFixed(0) + 'px 50px rgba(46,45,23,.2)';
+      });
+      wrap.addEventListener('pointerleave', function(){ img.style.transform = ''; img.style.boxShadow = ''; });
+    }
   });
 })();
 </script>
