@@ -1,12 +1,14 @@
 # Site da Kharen Henriques de Oliveira, psicóloga
 
-Site estático (HTML puro, sem build), publicado pelo GitHub Pages em https://ranyerodrigues.github.io/kharen-site/.
+Site estático (HTML puro, sem build). Em migração (05/12/2026) do GitHub Pages (https://ranyerodrigues.github.io/kharen-site/) para o Cloudflare Pages, que passa a ser a hospedagem oficial, inclusive dos testes. O GitHub fica só como cópia do código (recomendado: repositório privado).
 Este repositório é a fonte única do código do site. As decisões do projeto ficam no vault do Obsidian (notas 00 a 13); aqui vai só o que afeta o site.
 
 ## Arquivos
 
 1. `index.html`: página única. Estilos e textos ficam no próprio arquivo.
-2. `politica-de-privacidade.html`, `politica-de-cookies.html`, `termos-de-uso.html`.
+2. `politica-de-privacidade.html`, `politica-de-cookies.html`, `termos-de-uso.html`, `404.html` (página de erro do Cloudflare, caminhos absolutos).
+5. `_headers` (cabeçalhos de segurança e cache do Cloudflare Pages; inclui `X-Robots-Tag: noindex` da fase de testes) e `robots.txt` (bloqueia tudo na fase de testes). No lançamento, retirar os dois bloqueios.
+6. Publicação: só os arquivos do site vão para o Cloudflare (nunca `.git` nem `CLAUDE.md`).
 3. `fontes/`: Cormorant Garamond (títulos), Jost (texto), Allura (cursiva). Sem fontes externas.
 4. `marca/`: logos, símbolo, ícone, ilustrações, fotos (`kharen-foto-topo.jpg` no topo, camisa branca e caderno; `kharen-foto-sobre.jpg` em Sobre mim, blazer escuro e modelo de cérebro) e `kharen-compartilhamento-v2.jpg` (prévia de link, 1200x630, com a foto do topo).
 
