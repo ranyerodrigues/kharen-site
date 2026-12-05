@@ -1,3 +1,5 @@
-# Fase de testes: nada indexado. No lançamento, trocar por "Allow: /" e incluir o Sitemap.
+# Site lançado em 05/12/2026. Observação: no endereço do GitHub Pages (/kharen-site/) este arquivo
+# não é lido pelos buscadores, que só leem o robots.txt na raiz do domínio. Passa a valer com domínio próprio.
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://ranyerodrigues.github.io/kharen-site/sitemap.xml
